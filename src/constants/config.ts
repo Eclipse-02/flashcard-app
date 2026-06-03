@@ -1,0 +1,1 @@
+export const GITHUB_FLASHCARD_URL = "https://raw.githubusercontent.com/Eclipse-02/flashcard-data/main/flashcards.json";
